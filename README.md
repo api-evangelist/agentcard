@@ -77,8 +77,8 @@ Everything profiled for Agentcard is published on APIs.io rather than in this re
 - [Agentcard Authentication API](https://apis.io/apis/agentcard/agentcard-authentication-api/) — Exchange your client credentials for a platform access token, and introspect what a token acts as.
 - [Agentcard Connect API](https://apis.io/apis/agentcard/agentcard-connect-api/) — Connect a user to your platform: send a one-time code, verify it, record consent, and keep the connection alive.
 - [Agentcard Identity verification API](https://apis.io/apis/agentcard/agentcard-identity-verification-api/) — Verify a connected user's identity: upload their ID, submit any extra fields we ask for, then show a short face scan.
-- [Agentcard Wallet funding API](https://apis.io/apis/agentcard/agentcard-wallet-funding-api/) — Fund a connected user's wallet from your own UI — request a payment link, relay the phone verification code, and poll until the funds land.
-- [Agentcard Withdrawals API](https://apis.io/apis/agentcard/agentcard-withdrawals-api/) — Move money out of a connected user's wallet — to a saved bank account or a crypto address on Base. Transfers are processed manually by the Agentcard team,…
+- [Agentcard Member cards API](https://apis.io/apis/agentcard/agentcard-member-cards-api/) — The Member cards API from Agentcard — 4 operation(s) for member cards.
+- [Agentcard Purchase API](https://apis.io/apis/agentcard/agentcard-purchase-api/) — The Purchase API from Agentcard — 4 operation(s) for purchase.
 
 ### Published properties
 
@@ -132,6 +132,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Agentcard V2 Overlay](https://apis.io/overlays/agentcard/agentcard-v2-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agentcard API Rules](https://apis.io/rules/agentcard/agentcard-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -158,18 +164,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 55.9** — strong · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 58.8 |
-| Contract governance | 4.5 |
-| Operational transparency | 26.3 |
+| Contract quality | 61.4 |
+| Contract governance | 18.2 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 90.5 |
-| Access clarity | 44.7 |
+| Access clarity | 48.9 |
 
-**Agent readiness 72.2** — agent-native
+**Agent readiness 71.1** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -194,8 +200,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | three_quarters (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
 
-**Regulatory alignment 22.3** — Payments
+**Regulatory alignment 17.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agentcard/](https://apis.io/providers/agentcard/).
 
